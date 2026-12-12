@@ -1,4 +1,8 @@
 """Validate the GitHub preview and execute every cell with the bundled sample."""
+import os
+import sys
+os.environ.setdefault("SPARK_LOCAL_IP", "127.0.0.1")
+os.environ.setdefault("PYSPARK_PYTHON", sys.executable)
 import nbformat
 from nbconvert import HTMLExporter
 from IPython.core.interactiveshell import InteractiveShell
